@@ -8,7 +8,27 @@ abstract: >-
   time to retrieval, distances and nest size, with mixed-effects statistical analysis
   of trial-level results grouped by litter.
 authors:
-  - name: "Chavis Manzoni Team, INMED, INSERM"
+  - family-names: "Cáceres-Rodríguez"
+    given-names: "Alba"
+    affiliation: "INMED, INSERM, Aix-Marseille University, Marseille, France"
+  - family-names: "Strauss"
+    given-names: "Benjamin"
+    affiliation: "INMED, INSERM, Aix-Marseille University, Marseille, France"
+  - family-names: "Ferragu"
+    given-names: "Julien"
+    affiliation: "INMED, INSERM, Aix-Marseille University, Marseille, France"
+  - family-names: "Pereira"
+    given-names: "Jessica"
+    affiliation: "INMED, INSERM, Aix-Marseille University, Marseille, France"
+  - family-names: "Iezzi"
+    given-names: "Daniela"
+    affiliation: "INMED, INSERM, Aix-Marseille University, Marseille, France"
+  - family-names: "Chavis"
+    given-names: "Pascale"
+    affiliation: "INMED, INSERM, Aix-Marseille University, Marseille, France"
+  - family-names: "Manzoni"
+    given-names: "Olivier J."
+    affiliation: "INMED, INSERM, Aix-Marseille University, Marseille, France"
 doi: 10.5281/zenodo.23666985
 repository-code: "https://github.com/OliManzoni/MAS-PRT"
 license: MIT
@@ -18,3 +38,25 @@ keywords:
   - DeepLabCut
   - behavioural scoring
   - mixed models
+preferred-citation:
+  type: article
+  title: "Automated pup-level analysis reveals distinct effects of prenatal CBD and THC exposure on maternal retrieval"
+  authors:
+    - family-names: "Cáceres-Rodríguez"
+      given-names: "Alba"
+    - family-names: "Strauss"
+      given-names: "Benjamin"
+    - family-names: "Ferragu"
+      given-names: "Julien"
+    - family-names: "Pereira"
+      given-names: "Jessica"
+    - family-names: "Iezzi"
+      given-names: "Daniela"
+    - family-names: "Chavis"
+      given-names: "Pascale"
+    - family-names: "Manzoni"
+      given-names: "Olivier J."
+  journal: "bioRxiv"
+  year: 2026
+  doi: 10.64898/2026.09.22.753513
+  url: "https://www.biorxiv.org/content/10.64898/2026.09.22.753513v1"

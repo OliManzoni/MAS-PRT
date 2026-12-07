@@ -12,6 +12,8 @@ MAS is a pipeline designed to score automatically the Pup Retrieval Test. It com
 - Distance
 - Size of the Nest
 
+Article: Cáceres-Rodríguez A., Strauss B., Ferragu J., Pereira J., Iezzi D., Chavis P., Manzoni O.J. (2026). *Automated pup-level analysis reveals distinct effects of prenatal CBD and THC exposure on maternal retrieval*. bioRxiv, [doi:10.64898/2026.09.22.753513](https://doi.org/10.64898/2026.09.22.753513).
+
 Software archive (Zenodo): [10.5281/zenodo.23666985](https://doi.org/10.5281/zenodo.23666985). See `CITATION.cff` for how to cite.
 
 
