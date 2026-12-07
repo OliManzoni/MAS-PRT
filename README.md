@@ -14,7 +14,7 @@ MAS is a pipeline designed to score automatically the Pup Retrieval Test. It com
 
 Article: Cáceres-Rodríguez A., Strauss B., Ferragu J., Pereira J., Iezzi D., Chavis P., Manzoni O.J. (2026). *Automated pup-level analysis reveals distinct effects of prenatal CBD and THC exposure on maternal retrieval*. bioRxiv, [doi:10.64898/2026.09.22.753513](https://doi.org/10.64898/2026.09.22.753513).
 
-Software archive (Zenodo): [10.5281/zenodo.23666985](https://doi.org/10.5281/zenodo.23666985). See `CITATION.cff` for how to cite.
+Software archive (Zenodo): all versions [10.5281/zenodo.23666984](https://doi.org/10.5281/zenodo.23666984); version 1.0.0 (code of the article, DeepLabCut 2): [10.5281/zenodo.24938718](https://doi.org/10.5281/zenodo.24938718). See `CITATION.cff` for how to cite.
 
 
 [Installation guide](https://mas.readthedocs.io/en/latest/install.html#installation)

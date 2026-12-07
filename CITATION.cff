@@ -29,11 +29,14 @@ authors:
   - family-names: "Manzoni"
     given-names: "Olivier J."
     affiliation: "INMED, INSERM, Aix-Marseille University, Marseille, France"
-doi: 10.5281/zenodo.23666985
+doi: 10.5281/zenodo.23666984
 identifiers:
   - type: doi
-    value: 10.5281/zenodo.23666985
-    description: Software archive
+    value: 10.5281/zenodo.23666984
+    description: Software archive, all versions (concept DOI)
+  - type: doi
+    value: 10.5281/zenodo.24938718
+    description: Software archive, version 1.0.0 (code of the bioRxiv preprint)
   - type: doi
     value: 10.5281/zenodo.24935942
     description: Trained models (DeepLabCut pose model and Detectron2 nest detector)
