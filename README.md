@@ -22,6 +22,10 @@ Software archive (Zenodo): [10.5281/zenodo.23666985](https://doi.org/10.5281/zen
 
 To work, MAS uses a DeepLabCut detection of both the pup and the dam, and an automated detection of the Nest using Detectron2
 
+## Trained models
+
+The trained models (DeepLabCut pose model `PRT-Benj-2024-01-30` and Detectron2 nest detector `Nest10`) are archived on Zenodo: [10.5281/zenodo.24935942](https://doi.org/10.5281/zenodo.24935942). On this branch importing MAS downloads nothing: run `python -m MAS.models_download <folder>` (downloads `Models.zip` from Zenodo, checks its SHA-256 and extracts it), then set `MAS_DLC_CONFIG` to `<folder>/Models/PRT-Benj-2024-01-30/config.yaml` and `MAS_NEST_MODEL` to `<folder>/Models/Nest10`.
+
 ## DeepLabCut version on this branch
 
 The `main` branch currently contains the DeepLabCut 3.0.2 adaptation (Python 3.10–3.12), which runs the existing TensorFlow-trained model through DLC 3's TensorFlow engine. It has passed synthetic adapter and scoring checks only: **it has not been validated on real videos** against the published DeepLabCut 2 workflow. The original installation instructions and releases remain the reference for published analyses. See [DLC3 migration notes](DLC3_MIGRATION.md).

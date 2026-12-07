@@ -30,6 +30,13 @@ authors:
     given-names: "Olivier J."
     affiliation: "INMED, INSERM, Aix-Marseille University, Marseille, France"
 doi: 10.5281/zenodo.23666985
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.23666985
+    description: Software archive
+  - type: doi
+    value: 10.5281/zenodo.24935942
+    description: Trained models (DeepLabCut pose model and Detectron2 nest detector)
 repository-code: "https://github.com/OliManzoni/MAS-PRT"
 license: MIT
 keywords:
